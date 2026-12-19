@@ -1,5 +1,4 @@
 # Hi, I'm PharmGololo
-My Profile
 
 Pharmacist with an MSc in Social and Administrative Pharmacy,
 building skills in health economic modelling.
